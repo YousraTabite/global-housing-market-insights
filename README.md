@@ -4,6 +4,8 @@
 
 I used Excel to prepare 100 housing records from 13 countries and built six charts in Tableau. The two interactive dashboards explore how prices, property characteristics and satisfaction scores vary across the sample.
 
+**[Read the full report (PDF)](./Global-Housing-Market-Insights.pdf)**
+
 ## Interactive dashboards
 
 | Tableau Public | Charts |
